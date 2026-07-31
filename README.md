@@ -7,7 +7,7 @@ Developed by **Akshansh Hardaha (Antares)**.
 
 ---
 
-## 🧠 The Architecture: 1+7 Task Force
+## The Architecture: 1+7 Task Force
 Welt VX does not rely on a single monolithic prompt. It utilizes an **Orchestrator Agent** that routes user intent to one of 7 highly specialized AI tools:
 
 1. **The Orchestrator:** Determines user intent and routes payload data.
@@ -19,24 +19,23 @@ Welt VX does not rely on a single monolithic prompt. It utilizes an **Orchestrat
 7. **The Navigator:** Interprets vague scene descriptions and jumps the video player to exact timestamps.
 8. **The Guide:** Answers general questions and provides cross-video comparative summaries (Relative Video Intelligence).
 
-## 🚀 Core Technologies
-* **Frontend:** Streamlit
+## Core Technologies
+* **User Interface:** Streamlit
 * **AI Engine:** Google GenAI SDK (`gemini-3-flash-preview` / `gemini-3-pro-preview`)
-* **Database:** Google Cloud Firestore (Feedback & State Logging)
+* **Memory:** Google Cloud Firestore (Feedback & State Logging)
 * **Subtitles:** Python `srt` module
 
 ---
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### 1. Local Development
 Clone the repository and install the required dependencies:
 
 ```bash
-git clone [https://github.com/your-repo/welt-vx.git](https://github.com/your-repo/welt-vx.git)
+git clone https://github.com/your-repo/welt-vx.git
 cd welt-vx
 pip install -r requirements.txt
-
 ```
 
 ### 2. Secrets Configuration
@@ -58,11 +57,10 @@ private_key_id = "..."
 private_key = "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
 client_email = "..."
 client_id = "..."
-auth_uri = "[https://accounts.google.com/o/oauth2/auth](https://accounts.google.com/o/oauth2/auth)"
-token_uri = "[https://oauth2.googleapis.com/token](https://oauth2.googleapis.com/token)"
-auth_provider_x509_cert_url = "[https://www.googleapis.com/oauth2/v1/certs](https://www.googleapis.com/oauth2/v1/certs)"
+auth_uri = "https://accounts.google.com/o/oauth2/auth"
+token_uri = "https://oauth2.googleapis.com/token"
+auth_provider_x509_cert_url = "https://www.googleapis.com/oauth2/v1/certs"
 client_x509_cert_url = "..."
-
 ```
 
 ### 3. Launching the Environment
@@ -71,16 +69,11 @@ Run the application using Streamlit:
 
 ```bash
 streamlit run welt.py
-
 ```
 
 ---
 
-## 🔐 Proprietary Notice
+## Proprietary Notice
 
 **PROPRIETARY AND CONFIDENTIAL.**
 This source code is provided exclusively for evaluation purposes by the official judges of the Gemini API Developer Competition. It may not be copied, forked, distributed, or used for commercial purposes without explicit permission. See the `LICENSE` file for full terms.
-
-```
-
-```
